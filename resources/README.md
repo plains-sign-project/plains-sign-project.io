@@ -31,7 +31,7 @@ List of resources copied from homepage:
 
 Attempt at table:
 
-| Author | Title | Year | Source | Signs | Illustr. |
+| Author | Title | Year | Primary Source | Signs | Illustr. |
 |--------|-------|------|--------|------:|---------:|
 | Mallery | Gesture-Signs of the North American Indians | 1880 | Western North America | 700? | -- |
 | Clark | Indian Sign Language | 1885 | Northern Plains | 1,000 | -- |
