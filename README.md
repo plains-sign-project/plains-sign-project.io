@@ -43,7 +43,7 @@ The aim of this site is to make Plains Sign and information related to it easily
 - a way for users to upload their own signs
 - a way for users to comment on the different signs
 
-### Progress so far
+### Progress so far:
 
 - Dictionary page has been created
   - dictionary stored in cache, so searchable offline once the page is loaded or downloaded
@@ -57,10 +57,9 @@ The aim of this site is to make Plains Sign and information related to it easily
     - related headwords are italicized
       - but not yet linked
   - has all entries from Tomkin's dictionary
-    - no illustrations yet
+    - no illustrations yet, though they have been prepared
     - no bonus content yet (example sentences, synonymy, history)
   - has all entries from Clark's dictionary
-    - for many entries need to disambiguate where the sign description ends and commentary or notes begin
     - need to add synonyms
     - need to reformat tables
   - has a few entries from Hadley, just to test. no illustrations yet
