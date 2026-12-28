@@ -1,7 +1,5 @@
 Work in progress
 
-[insert resources here]
-
 I would like to have a table for all the dictionary resources that tells:
 - author
 - how many signs are in each dictionary
@@ -28,6 +26,13 @@ List of resources copied from homepage:
 - Various Articles
   - [Sign Language](https://publish.iupress.indiana.edu/read/speech-writing-and-sign/section/27a1ed66-74db-47da-bb30-2ab0acfbbf89)
 
+List of more recent dictionaries:
+- Amon 1968, *Talking Hands*. 204 signs.
+- Cody 1970, *Indian Talk*. 246 signs and illustrations.
+- Fronval & Dubois 1978, *Indian Signs and Signals*. 841 signs with 336 illustrations. Kiowa.
+- Hofsinde 1956, *Indian Sign Language*. 527 signs.
+- Liptak 1990, *North American Indian Sign Language*. 200 signs and illustrations.
+
 
 Attempt at table:
 
@@ -38,3 +43,13 @@ Attempt at table:
 | Hadley | Indian Sign Talk | 1893 | Kiowa? | 600 | 600 |
 | Seton  | Sign Talk | 1918 | Cheyenne | 1,715 | 700 |
 | Tomkins | Indian Sign Language | 1926 | Dakota | 800 | 400 |
+
+Table for newer, coprighted dictionaries:
+
+| Author | Year | Signs  | Illustr. | Title | Primary Source |
+|--------|-------|------|--------|------:|---------:|
+| Amon  | 1968  |  204  | ?? | *Talking Hands* |??|
+| Cody  | 1970  | 246  | 246 | *Indian Talk* |??|
+| Fronval & Dubois | 1978 | 841 | 336 | Indian Signs and Signals | Kiowa|
+| Hofsinde | 1956 | 527 | ?? | *Indian Sign Language* | ??|
+| Liptak | 1990 | 200 | 200 | *North American Indian Sign Language* | ??|
