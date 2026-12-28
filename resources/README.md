@@ -47,9 +47,9 @@ Attempt at table:
 Table for newer, coprighted dictionaries:
 
 | Author | Year | Signs  | Illustr. | Title | Primary Source |
-|--------|-------|------|--------|------:|---------:|
-| Amon  | 1968  |  204  | ?? | *Talking Hands* |??|
-| Cody  | 1970  | 246  | 246 | *Indian Talk* |??|
-| Fronval & Dubois | 1978 | 841 | 336 | Indian Signs and Signals | Kiowa|
+|--------|------|-----:|-------:|------|---------|
+| Amon  | 1968  |  204  | ?? | *Talking Hands* | ?? |
+| Cody  | 1970  | 246  | 246 | *Indian Talk* | ?? |
+| Fronval & Dubois | 1978 | 841 | 336 | *Indian Signs and Signals* | Kiowa |
 | Hofsinde | 1956 | 527 | ?? | *Indian Sign Language* | ??|
-| Liptak | 1990 | 200 | 200 | *North American Indian Sign Language* | ??|
+| Liptak | 1990 | 200 | 200 | *North American Indian Sign Language* | ?? |
