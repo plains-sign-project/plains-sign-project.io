@@ -54,3 +54,4 @@ Table for newer, coprighted dictionaries:
 | Hofsinde | 1956 | 527 | ?? | ?? | *Indian Sign Language* |
 | Liptak | 1990 | 200 | 200 | ?? | *North American Indian Sign Language* |
 | Scott (in Meadows) | 2015 | 50 pages | -- | ?? | *Through Indian Sign Language* |
+| Pahsetopah | 2023 | >200 | ?200 | ?? | *Talking with Hands* |
