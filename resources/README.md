@@ -37,7 +37,7 @@ List of more recent dictionaries:
 Table for older, free dictionaries included in this website's dictionary:
 
 | Author | Year | Signs | Illustr. | Primary Source | Title |
-|--------|-------|------|--------|------:|---------:|
+|--------|-------|-----:|-------:|------|---------|
 | Mallery | 1880 |  700? | -- | Western North America | Gesture-Signs of the North American Indians |
 | Clark | 1885 |  1,000 | -- | Northern Plains | Indian Sign Language |
 | Hadley | 1893 | 600 | 600 | Kiowa? | Indian Sign Talk |
