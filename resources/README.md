@@ -53,4 +53,4 @@ Table for newer, coprighted dictionaries:
 | Fronval & Dubois | 1978 | 841 | 336 | Kiowa | *Indian Signs and Signals* |
 | Hofsinde | 1956 | 527 | ?? | ?? | *Indian Sign Language* |
 | Liptak | 1990 | 200 | 200 | ?? | *North American Indian Sign Language* |
-| Meadows (& Scott) | 2015 | 50 pages | -- | ?? | *Through Indian Sign Language* |
+| Scott (in Meadows) | 2015 | 50 pages | -- | ?? | *Through Indian Sign Language* |
