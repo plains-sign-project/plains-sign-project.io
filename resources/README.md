@@ -34,7 +34,7 @@ List of more recent dictionaries:
 - Liptak 1990, *North American Indian Sign Language*. 200 signs and illustrations.
 
 
-Attempt at table:
+Table for older, free dictionaries included in this website's dictionary:
 
 | Author | Year | Signs | Illustr. | Primary Source | Title |
 |--------|-------|------|--------|------:|---------:|
