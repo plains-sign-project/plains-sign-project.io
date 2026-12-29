@@ -36,21 +36,21 @@ List of more recent dictionaries:
 
 Attempt at table:
 
-| Author | Title | Year | Primary Source | Signs | Illustr. |
+| Author | Year | Signs | Illustr. | Primary Source | Title |
 |--------|-------|------|--------|------:|---------:|
-| Mallery | Gesture-Signs of the North American Indians | 1880 | Western North America | 700? | -- |
-| Clark | Indian Sign Language | 1885 | Northern Plains | 1,000 | -- |
-| Hadley | Indian Sign Talk | 1893 | Kiowa? | 600 | 600 |
-| Seton  | Sign Talk | 1918 | Cheyenne | 1,715 | 700 |
-| Tomkins | Indian Sign Language | 1926 | Dakota | 800 | 400 |
+| Mallery | 1880 |  700? | -- | Western North America | Gesture-Signs of the North American Indians |
+| Clark | 1885 |  1,000 | -- | Northern Plains | Indian Sign Language |
+| Hadley | 1893 | 600 | 600 | Kiowa? | Indian Sign Talk |
+| Seton  |  1918 | 1,715 | 700 | Cheyenne | Sign Talk |
+| Tomkins | 1926 | 800 | 400 | Dakota | Indian Sign Language |
 
 Table for newer, coprighted dictionaries:
 
-| Author | Year | Signs  | Illustr. | Title | Primary Source |
+| Author | Year | Signs  | Illustr. | Primary Source | Title |
 |--------|------|-----:|-------:|------|---------|
-| Amon  | 1968  |  204  | ?? | *Talking Hands* | ?? |
-| Cody  | 1970  | 246  | 246 | *Indian Talk* | ?? |
-| Fronval & Dubois | 1978 | 841 | 336 | *Indian Signs and Signals* | Kiowa |
-| Hofsinde | 1956 | 527 | ?? | *Indian Sign Language* | ??|
-| Liptak | 1990 | 200 | 200 | *North American Indian Sign Language* | ?? |
-| Meadows (& Scott) | 2015 | 50 pages | -- | *Through Indian Sign Language* | ?? |
+| Amon  | 1968  |  204  | ?? | ?? | *Talking Hands* |
+| Cody  | 1970  | 246  | 246 | ?? | *Indian Talk* |
+| Fronval & Dubois | 1978 | 841 | 336 | Kiowa | *Indian Signs and Signals* |
+| Hofsinde | 1956 | 527 | ?? | ?? | *Indian Sign Language* |
+| Liptak | 1990 | 200 | 200 | ?? | *North American Indian Sign Language* |
+| Meadows (& Scott) | 2015 | 50 pages | -- | ?? | *Through Indian Sign Language* |
